@@ -2,7 +2,7 @@
 const CONTACT = {
   whatsapp: "",   // شماره با کد کشور و بدون صفر و + ، مثلاً 989141234567
   telegram: "Iamnotinhere",   // نام کاربری تلگرام بدون @ ، مثلاً nowkhesht
-  email: "parigh.gh@gmail.com"       // مثلاً hello@nowkhesht.ir
+  email: "info@nowkhesht.ir"       // مثلاً hello@nowkhesht.ir
 };
 // =====================================================
 
