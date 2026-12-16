@@ -29,7 +29,7 @@
     <a class="brand" href="./"><img src="assets/img/mark.svg" alt=""><span>نوخشت</span></a>
     <button class="menu-toggle" aria-expanded="false" aria-controls="nav">منو</button>
     <nav class="nav" id="nav">
-      <a href="./#services">خدمات</a><a href="./#about">درباره‌ی من</a><a href="./#projects">پرونده‌ها</a><a href="./services/">مدل‌سازی و تحلیل</a><a href="./articles/">مقاله‌ها</a>
+      <a href="./#services">خدمات</a><a href="./#about">درباره‌ی من</a><a href="./#projects">پرونده‌ها</a><a href="./services/">مدل‌سازی و تحلیل</a><a href="./articles/">مقاله‌ها</a><a href="./#careers">همکاری با ما</a>
       <a class="btn" href="./#consult">درخواست مشاوره</a>
       <span class="lang"><a href="" hreflang="fa" lang="fa" aria-current="true">فا</a><a href="en/" hreflang="en" lang="en">EN</a><a href="it/" hreflang="it" lang="it">IT</a></span>
     </nav>
@@ -203,9 +203,37 @@
       <label for="f-details">توضیح کوتاه<textarea id="f-details" name="details" placeholder="مثلاً: ترک مورب کنار پنجره‌ی طبقه‌ی اول"></textarea></label>
       <div class="send-to">
         <button class="btn" data-channel="telegram">ارسال در تلگرام</button>
-                <button class="btn ghost" data-channel="email">ارسال با ایمیل</button>
+        <button class="btn ghost" data-channel="email">ارسال با ایمیل</button>
       </div>
       <p id="form-msg" class="form-msg" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<section id="careers">
+  <div class="wrap consult">
+    <div style="display:grid;gap:16px;align-content:start">
+      <span class="eyebrow">همکاری با ما</span>
+      <h2>به تیم نوخشت بپیوندید</h2>
+      <p class="muted">اگر به بهسازی ساختمان، تحلیل سازه‌ای، انرژی، مرمت یا مدل‌سازی علاقه دارید، رزومه‌تان را بفرستید.</p>
+      <p class="note">فرمت‌های مجاز رزومه: PDF, DOC, DOCX (حداکثر ۵ مگابایت). شناسه فرم Formspree را در نشانی فرم جایگزین کنید.</p>
+    </div>
+    <form id="careers-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" enctype="multipart/form-data">
+      <div class="row2">
+        <label for="c-fname">نام<input id="c-fname" name="first_name" required autocomplete="given-name"></label>
+        <label for="c-lname">نام خانوادگی<input id="c-lname" name="last_name" required autocomplete="family-name"></label>
+      </div>
+      <div class="row2">
+        <label for="c-email">ایمیل<input id="c-email" type="email" name="email" required autocomplete="email" dir="ltr"></label>
+        <label for="c-phone">شماره تماس<input id="c-phone" type="tel" name="phone" required inputmode="tel" autocomplete="tel" dir="ltr"></label>
+      </div>
+      <label for="c-cv">آپلود رزومه (CV)
+        <input id="c-cv" type="file" name="cv" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" required>
+      </label>
+      <div class="send-to">
+        <button class="btn" type="submit">ارسال درخواست همکاری</button>
+      </div>
+      <p id="careers-msg" class="form-msg" role="status"></p>
     </form>
   </div>
 </section>
